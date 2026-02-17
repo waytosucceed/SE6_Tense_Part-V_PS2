@@ -1,0 +1,45 @@
+{
+  "heading": "SE6_Tense Part-V (Writing)",
+  "topics": [
+    {
+      "heading": "Tense Part-V (Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Dearth”, <br>which means - A scarcity or lack of something",
+          "text_area": "",
+          "answer": ["There is a dearth of clean drinking water in the drought-stricken region."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Capricious”, <br>which means - Sudden and unpredictable in behaviour or mood; impulsive.",
+          "text_area": "",
+          "answer": ["Her capricious decisions made it difficult for the team to plan."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Enervating”,<br> which means - Causing one to feel drained of energy or vitality; exhausting.",
+          "text_area": "",
+          "answer": ["The enervating heat of the desert drained the travellers of all their strength."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Writing Activity:<br> Think about your last birthday party. <br>Write about it, describing how it went, what you did, what the highlights were, etc. <br>(Word Limit 100-150 words) <br>Now, pick a sentence from your passage, and then transform it into all other tenses. ",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "Read the passage carefully. Now, rewrite it in the FUTURE tense (you can use simple, continuous, perfect, and perfect continuous).<br><br>You don’t have to force it, and you can freely change the sentences however you want, as long as the meaning and sequence stay the same.<br><br><b>Original Passage:</b><br>Last year, my sister Emma decided to learn Spanish. By September, she had been researching different learning methods for two months. She finally enrolled in an online course and downloaded several language apps on her phone.<br>In the beginning, she was studying vocabulary for one hour every evening after dinner. She felt frustrated because the pronunciation was difficult. By November, she had memorised over 500 words. She had been practising with native speakers online for eight weeks by then.<br>During December, her progress accelerated. She was watching Spanish movies with subtitles every weekend. Her confidence grew steadily. By Christmas, she had completed three course levels and had been learning for four months straight.<br>In January, she was chatting with Spanish-speaking friends regularly on video calls. They were helping her improve her conversational skills. By February, she had been studying consistently for six months.<br>When she took her proficiency test in March, she passed with an excellent score. She had achieved her goal. The experience taught her that consistent practice was more important than natural talent. Now she plans to visit Spain this summer to use her new skills.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
